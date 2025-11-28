@@ -1,6 +1,12 @@
 {
   "extends": "expo/tsconfig.base",
   "compilerOptions": {
-    "strict": true
-  }
+    "baseUrl": "."
+  },
+  "include": [
+    "App.tsx",
+    "index.js",
+    "src/**/*",
+    "banco/**/*"
+  ]
 }
